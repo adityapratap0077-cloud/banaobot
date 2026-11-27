@@ -754,12 +754,12 @@ button.btn { font: inherit; font-family: var(--font-mono); }
   padding: 22px 28px;
   text-decoration: none;
   color: var(--ink);
-  transition: background 120ms ease, padding-left 120ms ease;
+  transition: background 120ms ease, transform 120ms ease;
 }
 .bot-row + .bot-row { border-top: 2px solid var(--ink); }
 .bot-row:hover {
   background: var(--paper);
-  padding-left: 36px;
+  transform: translateX(8px);
   color: var(--ink);
 }
 .bot-row .bot-name {
@@ -1204,7 +1204,7 @@ button.btn { font: inherit; font-family: var(--font-mono); }
   .auth-card { padding: 34px 26px; box-shadow: 4px 4px 0 var(--ink); }
 
   .bot-row { flex-wrap: wrap; gap: 10px; padding: 20px; }
-  .bot-row:hover { padding-left: 26px; }
+  .bot-row:hover { transform: translateX(6px); }
   .bot-row .bot-name { flex-basis: 100%; white-space: normal; }
   .bot-meta { width: 100%; justify-content: space-between; }
 
