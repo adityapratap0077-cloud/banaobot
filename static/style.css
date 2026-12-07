@@ -1335,7 +1335,7 @@ button.btn { font: inherit; font-family: var(--font-mono); }
   content: counter(howto, decimal-leading-zero);
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
-  color: #e85d26;
+  color: var(--accent-deep);
   flex: none;
 }
 .howto li p { margin: 0; line-height: 1.55; }
